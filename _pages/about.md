@@ -46,11 +46,11 @@ Land use uncertainty can trigger housing speculation. We study the federal 30-by
 </small><br><br/></div>
 
 
-**[Run Down or Reallocate? Firm Responses to Transition Risk](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5242276)**\
+**[Run Down or Reallocate? Firm Responses to Ambitious Environmental Objectives](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5242276)**\
 <small>with Ricardo Peña</small>\
 <small>[ <a href="#/" onclick="visib('bds')">Abstract</a> ]</small>
 <div id="bds" style="display: none; text-align: justify; line-height: 1.2" ><small>
-We study firms’ responses to transition risk from anticipated U.S. conservation policy. Linking polluting establishments to a validated measure of unprotected endangered biodiversity, we find that high-exposure single-plant firms increase emissions and production while reducing abatement. Exposed facilities of multi-plant firms do the opposite. The former is consistent with accelerated use of potentially stranded assets; the latter provides evidence of within-firm reallocation. Responses are imperfect, as Tobin’s Q declines for each firm. Vegetation and avian biodiversity decline near exposed single-plant facilities, with no improvement near multi-plant facilities. Thus, we find transition risk generates unintended effects when firms lack reallocation margins.
+We study firms' responses to the 2021 U.S. commitment aiming to roughly double the share of land under conservation to 30% by 2030. Single-plant firms operating near imperiled species with limited habitat protection increased on-site toxic releases and production while adopting fewer abatement measures, consistent with a stranded asset response. Multi-plant firms reallocated internally, cutting toxic releases and production at more exposed sites. After the commitment's revocation in 2025, toxic release responses reversed, yet vegetation remained depressed near exposed single-plant facilities, with no gains near multi-plant facilities. Thus, uncertain environmental objectives can induce lasting environmental harm that undermines policy.
 </small><br><br/></div>
 
 
